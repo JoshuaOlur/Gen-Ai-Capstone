@@ -1,0 +1,11 @@
+Question: What is tokenization?
+Answer: Tokenization converts text into tokens or numbers so a model can process it.
+
+Question: What is self-attention?
+Answer: Self-attention lets each token compare itself with earlier tokens in the context.
+
+Question: What is deployment?
+Answer: Deployment makes a trained model available through an application or API.
+
+Question: Why use a verification agent?
+Answer: A verification agent compares generated output with trusted facts and flags weak answers.

@@ -1,0 +1,18 @@
+A large language model predicts the next token based on previous tokens.
+Tokenization converts human text into numbers that a model can process.
+Embeddings turn tokens into vectors that capture meaning.
+A transformer uses self-attention to understand relationships between words.
+Self-attention helps the model decide which tokens are important.
+Training updates model weights so predictions become more accurate.
+Evaluation checks how well the model performs after training.
+Deployment makes a trained model available to users through an application or API.
+RAG means retrieval augmented generation. It helps reduce hallucinations by using outside information.
+A verification agent checks model output against trusted information.
+Hallucinations happen when AI confidently gives false information.
+AI safety includes filtering harmful content, reducing misuse, and using human oversight.
+Prompt injection is an attack where a user tries to override system instructions.
+A good AI pipeline includes data preparation, tokenization, model architecture, training, evaluation, and deployment.
+Pre-training teaches a model general patterns from unlabeled text.
+Fine-tuning adapts a trained model to a smaller and more specific task.
+Benchmarks and task-specific tests help measure whether a language model is useful.
+Monitoring deployed models helps teams track latency, accuracy, and user feedback.

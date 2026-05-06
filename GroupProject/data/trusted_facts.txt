@@ -1,0 +1,10 @@
+# One trusted fact per line. Blank lines and comment lines are ignored.
+Tokenization converts text into tokens or numbers.
+Embeddings turn tokens into vectors.
+Transformers use self-attention.
+Large language models predict the next token.
+RAG uses retrieved information to reduce hallucinations.
+Deployment makes a model available through an API.
+Evaluation checks model performance.
+Fine-tuning adapts a trained model to a specific task.
+A verification agent checks output against trusted information.
